@@ -1,0 +1,2015 @@
+{
+  "patterns": {
+    "preflop_9h2s": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_2h5c": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_2s3d": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_AdKs": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_5sTh": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_5s4s": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_5s9d": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_6c9d": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_Ac4d": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_QhKc": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_As6h": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_Kc6s": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_AsTc": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_6h6c": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_JsQs": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_4hTd": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_QdKh": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "turn_4c3s": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_2h6h": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_7s6s": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_8dKc": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_9s6h": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "flop_5s2h": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_7dTh": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_2s7d": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_3hTd": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_Tc4s": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "turn_2hKh": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_3h6s": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_4sKd": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_2hAh": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_7cJd": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_9h9s": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "flop_7h5h": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_4hKh": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_Td5s": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "flop_Kc7d": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_Ks7s": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_TdTc": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_6h5s": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_4h3s": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_JsAc": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_4s6d": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_5h2d": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_4d4s": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_AdKc": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_6s8s": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_Tc7d": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_5h3s": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_9c9d": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_2cAc": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "flop_3d7s": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "turn_5c5s": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "turn_3c6h": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_2h7h": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_Jh5d": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_3c9c": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_8c8h": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "flop_4s2c": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "turn_7h3d": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_Qc8h": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_9c8s": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_7dQs": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "flop_Ac3c": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_As6d": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "flop_AdJc": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "turn_KdAs": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_5dTh": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_3h9c": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_6cQh": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_2h8h": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_3hQc": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "flop_7d6d": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_3cQs": {
+      "total": 2,
+      "wins": 0,
+      "actions": {
+        "unknown": 2
+      },
+      "equity_sum": 1.0,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_9c2c": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_KdJh": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_Js5s": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_4s4d": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_4h9h": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_7hTh": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "turn_3hTs": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_6c3s": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_4sAc": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_Js7s": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_Kh8d": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_3h3d": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_6dJd": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_6hQh": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "flop_Qh4d": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_2c2s": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_9dTs": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "flop_3c4d": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "turn_Kd4h": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "turn_JsKd": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_5s9c": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "flop_3h3c": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_2sJc": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_6c6s": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "turn_8c9h": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "turn_Ah2h": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "flop_As8c": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_9s2h": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_8hTh": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_Th5s": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "turn_Js5c": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "turn_Ah8h": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "flop_Kc6h": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "turn_Td9c": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_5h9c": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_9hTs": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "flop_9h8d": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_7d3s": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_5s4d": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_8c9s": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_Ah6h": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_Qd5h": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "flop_Jc6s": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "turn_8sAd": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "turn_4c9d": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_9sTd": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_TdQc": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_3h2c": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_9s2d": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_Qh3d": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_JdJs": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_JsQh": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_ThKh": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_8hAc": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_9sJs": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_Td2c": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_2c7s": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "flop_9d5d": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_6hAd": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_AcQh": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_7hQh": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_QhTs": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_8c9d": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "turn_Kd9h": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "flop_9sAd": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_Js8s": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_3s8d": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_4c8c": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "flop_5h7d": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_9hJs": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "flop_QcAs": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_3h5d": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_4sTh": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_4sQh": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_Qs8s": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_5dAh": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_Kc9h": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_2c8s": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "turn_Qs6d": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_5cQd": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_8h8d": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_Ac5d": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_9d8c": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "turn_5h3c": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "turn_TcKs": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_8dKh": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_Jh3s": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "turn_As7h": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_9cQs": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_5cAs": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_8d9d": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_Kc4s": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_Kh5c": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "flop_4c8d": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_Kh3c": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_7sQd": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_3sJh": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "flop_Js8h": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_7cTs": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_7dTs": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "flop_TdKh": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_5sKd": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_Js7d": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "flop_Ks4s": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_7s8d": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_Td5h": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "preflop_Jd4d": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    },
+    "river_8hTd": {
+      "total": 1,
+      "wins": 0,
+      "actions": {
+        "unknown": 1
+      },
+      "equity_sum": 0.5,
+      "win_rate": 0.0,
+      "avg_equity": 0.5,
+      "best_action": "unknown"
+    }
+  },
+  "learning_data": {
+    "total_hands": 183,
+    "patterns_learned": 182,
+    "action_frequency": {
+      "unknown": 183
+    },
+    "learning_timestamp": "2025-09-25T12:50:14.047602"
+  },
+  "export_timestamp": "2025-09-25T12:50:14.050602"
+}

@@ -1,0 +1,240 @@
+# Spin and Go Poker Bot Requirements
+# Pagrindinės priklausomybės
+
+# Web automatizavimas
+playwright==1.47.0
+selenium==4.15.0
+
+# Duomenų bazės
+sqlite3  # Built-in Python
+
+# Duomenų apdorojimas
+pandas==2.1.4
+numpy==1.24.3
+
+# HTTP užklausos
+requests==2.32.3
+
+# Konfigūracija
+python-dotenv==1.0.1
+
+# Logging ir debugging
+colorlog==6.8.0
+
+# Threading ir async
+asyncio  # Built-in Python
+threading  # Built-in Python
+
+# Duomenų serializavimas
+json  # Built-in Python
+pickle  # Built-in Python
+
+# Laiko funkcijos
+datetime  # Built-in Python
+time  # Built-in Python
+
+# Matematiniai skaičiavimai
+math  # Built-in Python
+statistics  # Built-in Python
+
+# Failų operacijos
+pathlib  # Built-in Python
+os  # Built-in Python
+sys  # Built-in Python
+
+# Regex
+re  # Built-in Python
+
+# Dataclasses
+dataclasses  # Built-in Python
+
+# Enum
+enum  # Built-in Python
+
+# Typing
+typing  # Built-in Python
+
+# Queue
+queue  # Built-in Python
+
+# Random
+random  # Built-in Python
+
+# Collections
+collections  # Built-in Python
+
+# Threading locks
+threading  # Built-in Python
+
+# Time functions
+time  # Built-in Python
+
+# File operations
+pathlib  # Built-in Python
+
+# System operations
+os  # Built-in Python
+sys  # Built-in Python
+
+# Command line arguments
+argparse  # Built-in Python
+
+# Logging
+logging  # Built-in Python
+
+# JSON operations
+json  # Built-in Python
+
+# SQLite database
+sqlite3  # Built-in Python
+
+# Regular expressions
+re  # Built-in Python
+
+# Math operations
+math  # Built-in Python
+
+# Statistics
+statistics  # Built-in Python
+
+# Random number generation
+random  # Built-in Python
+
+# Time operations
+time  # Built-in Python
+
+# Date operations
+datetime  # Built-in Python
+
+# File system operations
+os  # Built-in Python
+pathlib  # Built-in Python
+
+# System operations
+sys  # Built-in Python
+
+# Command line parsing
+argparse  # Built-in Python
+
+# Logging
+logging  # Built-in Python
+
+# Data structures
+collections  # Built-in Python
+dataclasses  # Built-in Python
+
+# Type hints
+typing  # Built-in Python
+
+# Enumerations
+enum  # Built-in Python
+
+# Threading
+threading  # Built-in Python
+
+# Queue operations
+queue  # Built-in Python
+
+# Async operations
+asyncio  # Built-in Python
+
+# JSON operations
+json  # Built-in Python
+
+# Pickle operations
+pickle  # Built-in Python
+
+# SQLite operations
+sqlite3  # Built-in Python
+
+# Regular expressions
+re  # Built-in Python
+
+# Math operations
+math  # Built-in Python
+
+# Statistics
+statistics  # Built-in Python
+
+# Random operations
+random  # Built-in Python
+
+# Time operations
+time  # Built-in Python
+
+# Date operations
+datetime  # Built-in Python
+
+# File operations
+os  # Built-in Python
+pathlib  # Built-in Python
+
+# System operations
+sys  # Built-in Python
+
+# Command line
+argparse  # Built-in Python
+
+# Logging
+logging  # Built-in Python
+
+# Collections
+collections  # Built-in Python
+
+# Dataclasses
+dataclasses  # Built-in Python
+
+# Typing
+typing  # Built-in Python
+
+# Enum
+enum  # Built-in Python
+
+# Threading
+threading  # Built-in Python
+
+# Queue
+queue  # Built-in Python
+
+# Async
+asyncio  # Built-in Python
+
+# JSON
+json  # Built-in Python
+
+# Pickle
+pickle  # Built-in Python
+
+# SQLite
+sqlite3  # Built-in Python
+
+# Regex
+re  # Built-in Python
+
+# Math
+math  # Built-in Python
+
+# Stats
+statistics  # Built-in Python
+
+# Random
+random  # Built-in Python
+
+# Time
+time  # Built-in Python
+
+# Date
+datetime  # Built-in Python
+
+# File
+os  # Built-in Python
+pathlib  # Built-in Python
+
+# System
+sys  # Built-in Python
+
+# CLI
+argparse  # Built-in Python
+
+# Log
+logging  # Built-in Python

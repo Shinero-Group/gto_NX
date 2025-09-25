@@ -1,0 +1,242 @@
+2025-09-24 09:32:49,566 - advanced_database_system - INFO - Advanced Database System inicializuotas
+2025-09-24 09:32:49,567 - tools.optimized_hand_processor - INFO - ML sistema inicializuota
+2025-09-24 09:32:49,569 - neural_hand_evaluator - WARNING - Nepavyko krauti modelio: [Errno 2] No such file or directory: 'hand_evaluator_model.pth'. Naudojamas untrained modelis.
+2025-09-24 09:32:49,571 - tools.optimized_hand_processor - INFO - Neural evaluator inicializuotas
+2025-09-24 09:33:04,675 - advanced_database_system - INFO - SQLite duomenų bazė inicializuota
+2025-09-24 09:33:04,675 - advanced_database_system - INFO - SQLite duomenų bazė inicializuota
+2025-09-24 09:33:04,676 - advanced_database_system - INFO - Advanced Database System inicializuotas
+2025-09-24 09:33:04,676 - tools.optimized_hand_processor - INFO - Duomenų bazė inicializuota
+2025-09-24 09:33:04,677 - tools.optimized_hand_processor - INFO - ML sistema inicializuota
+2025-09-24 09:33:04,679 - neural_hand_evaluator - WARNING - Nepavyko krauti modelio: [Errno 2] No such file or directory: 'hand_evaluator_model.pth'. Naudojamas untrained modelis.
+2025-09-24 09:33:04,682 - tools.optimized_hand_processor - INFO - Neural evaluator inicializuotas
+2025-09-24 09:33:04,682 - tools.optimized_hand_processor - INFO - Pradedamas rankų apdorojimas...
+2025-09-24 09:33:04,683 - tools.optimized_hand_processor - INFO - Rasta 5 failų
+2025-09-24 09:33:04,693 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:33:04,912 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:33:04,928 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:33:04,946 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:33:08,014 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:33:08,693 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:33:08,701 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:33:12,510 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:33:12,518 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:33:12,805 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:33:13,434 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:33:16,432 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:33:16,448 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:33:17,750 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:33:20,296 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:33:20,305 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:33:22,198 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:33:22,565 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:33:24,140 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:33:24,155 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:33:27,466 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:33:28,052 - tools.optimized_hand_processor - INFO - Failas apdorotas: 20250923_Expresso(993670165)_real_holdem_no-limit.txt
+2025-09-24 09:33:28,068 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:33:28,076 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:33:30,764 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:33:31,746 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:33:32,122 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:33:35,443 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:33:36,337 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:33:36,817 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:33:39,062 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:33:39,151 - tools.optimized_hand_processor - INFO - Failas apdorotas: 20250923_Expresso(993669671)_real_holdem_no-limit.txt
+2025-09-24 09:33:40,857 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:33:43,067 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:33:44,215 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:33:45,078 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:33:47,666 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:33:49,223 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:33:51,036 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:33:51,145 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:33:54,407 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:33:55,149 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:33:57,146 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:33:57,768 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:34:01,083 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:34:01,092 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:34:03,021 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:34:04,370 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:34:06,933 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:34:07,671 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:34:08,923 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:34:10,981 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:34:12,789 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:34:14,291 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:34:14,812 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:34:17,680 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:34:18,780 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:34:20,843 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:34:21,059 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:34:24,613 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:34:24,945 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:34:26,983 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:34:27,911 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:34:30,914 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:34:31,316 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:34:33,025 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:34:34,724 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:34:36,931 - tools.optimized_hand_processor - INFO - Failas apdorotas: 20250923_Expresso(993670823)_real_holdem_no-limit.txt
+2025-09-24 09:34:37,859 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:34:38,013 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:34:39,845 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:34:41,709 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:34:41,914 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:34:44,367 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:34:44,536 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:34:46,298 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:34:48,380 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:34:48,568 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:34:50,874 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:34:51,525 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:34:52,728 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:34:55,048 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:34:55,217 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:34:56,980 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:34:58,745 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:34:59,058 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:35:01,436 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:35:01,654 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:35:03,162 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:35:05,302 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:35:05,474 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:35:07,913 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:35:08,106 - tools.optimized_hand_processor - INFO - Failas apdorotas: 20250923_Expresso(993670777)_real_holdem_no-limit.txt
+2025-09-24 09:35:08,537 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:35:09,009 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:35:09,486 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:35:09,957 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:35:10,434 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:35:10,904 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:35:11,375 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:35:11,847 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:35:12,320 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:35:12,793 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:35:13,269 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:35:13,737 - tools.optimized_hand_processor - INFO - Apdorota 100 rankų
+2025-09-24 09:35:13,744 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 29 values were supplied
+2025-09-24 09:35:14,210 - tools.optimized_hand_processor - INFO - Failas apdorotas: 20250923_Expresso(993670112)_real_holdem_no-limit.txt
+2025-09-24 09:35:14,210 - tools.optimized_hand_processor - INFO - Rezultatai: 5/5 failų, 101 rankų
+2025-09-24 09:35:14,211 - tools.optimized_hand_processor - INFO - Statistikos išsaugotos: {'timestamp': 1758695714.2116318, 'processed_hands': 101, 'error_count': 0, 'processing_time': 129.5294907093048, 'files_processed': 5, 'successful_files': 5, 'total_hands_in_files': 101}
+2025-09-24 09:35:14,211 - tools.optimized_hand_processor - INFO - Apdorojimas baigtas: 101 rankų per 129.53s
+2025-09-24 09:36:59,867 - advanced_database_system - INFO - SQLite duomenų bazė inicializuota
+2025-09-24 09:36:59,868 - advanced_database_system - INFO - SQLite duomenų bazė inicializuota
+2025-09-24 09:36:59,868 - advanced_database_system - INFO - Advanced Database System inicializuotas
+2025-09-24 09:36:59,868 - tools.optimized_hand_processor - INFO - Duomenų bazė inicializuota
+2025-09-24 09:36:59,869 - tools.optimized_hand_processor - INFO - ML sistema inicializuota
+2025-09-24 09:36:59,871 - neural_hand_evaluator - WARNING - Nepavyko krauti modelio: [Errno 2] No such file or directory: 'hand_evaluator_model.pth'. Naudojamas untrained modelis.
+2025-09-24 09:36:59,873 - tools.optimized_hand_processor - INFO - Neural evaluator inicializuotas
+2025-09-24 09:36:59,873 - tools.optimized_hand_processor - INFO - Pradedamas rankų apdorojimas...
+2025-09-24 09:36:59,873 - tools.optimized_hand_processor - INFO - Rasta 5 failų
+2025-09-24 09:36:59,888 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:37:00,203 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:37:00,212 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:37:00,214 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:37:01,734 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:37:03,867 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:37:04,807 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:37:05,403 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:37:07,564 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:37:08,479 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:37:09,108 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:37:09,455 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:37:11,241 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:37:12,772 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:37:14,032 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:37:14,899 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:37:16,455 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:37:16,712 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:37:18,713 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:37:18,775 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:37:20,247 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:37:22,391 - tools.optimized_hand_processor - INFO - Failas apdorotas: 20250923_Expresso(993670165)_real_holdem_no-limit.txt
+2025-09-24 09:37:22,399 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:37:23,387 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:37:23,893 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:37:25,015 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:37:27,468 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:37:27,863 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:37:30,396 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:37:31,006 - tools.optimized_hand_processor - INFO - Failas apdorotas: 20250923_Expresso(993669671)_real_holdem_no-limit.txt
+2025-09-24 09:37:31,936 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:37:32,488 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:37:35,179 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:37:36,376 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:37:38,359 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:37:38,418 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:37:41,634 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:37:42,147 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:37:44,168 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:37:44,870 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:37:48,068 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:37:48,211 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:37:50,141 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:37:51,404 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:37:53,821 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:37:54,618 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:37:55,971 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:37:57,851 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:37:59,577 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:38:01,040 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:38:01,732 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:38:04,221 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:38:05,281 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:38:07,443 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:38:07,494 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:38:10,663 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:38:11,044 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:38:13,281 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:38:13,881 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:38:16,937 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:38:17,253 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:38:19,206 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:38:20,472 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:38:22,674 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:38:23,683 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:38:24,999 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:38:26,988 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:38:28,498 - tools.optimized_hand_processor - INFO - Failas apdorotas: 20250923_Expresso(993670823)_real_holdem_no-limit.txt
+2025-09-24 09:38:29,756 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:38:29,888 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:38:31,734 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:38:33,426 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:38:33,549 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:38:35,825 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:38:36,768 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:38:37,449 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:38:39,741 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:38:39,920 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:38:41,509 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:38:43,513 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:38:43,639 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:38:46,172 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:38:46,532 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:38:48,100 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:38:50,020 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:38:50,177 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:38:52,505 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:38:52,955 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:38:54,465 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:38:56,386 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:38:56,602 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:38:58,979 - tools.optimized_hand_processor - INFO - Failas apdorotas: 20250923_Expresso(993670777)_real_holdem_no-limit.txt
+2025-09-24 09:38:58,980 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:38:59,456 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:38:59,931 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:39:00,417 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:39:00,896 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:39:01,367 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:39:01,838 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:39:02,315 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:39:02,786 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:39:03,254 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:39:03,730 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:39:04,199 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:39:04,668 - tools.optimized_hand_processor - INFO - Apdorota 100 rankų
+2025-09-24 09:39:04,675 - ml_learning_system - ERROR - Klaida išsaugant mokymosi duomenis: table learning_data has 28 columns but 30 values were supplied
+2025-09-24 09:39:05,142 - tools.optimized_hand_processor - INFO - Failas apdorotas: 20250923_Expresso(993670112)_real_holdem_no-limit.txt
+2025-09-24 09:39:05,143 - tools.optimized_hand_processor - INFO - Rezultatai: 5/5 failų, 101 rankų
+2025-09-24 09:39:05,143 - tools.optimized_hand_processor - INFO - Statistikos išsaugotos: {'timestamp': 1758695945.1430366, 'processed_hands': 101, 'error_count': 0, 'processing_time': 125.26972222328186, 'files_processed': 5, 'successful_files': 5, 'total_hands_in_files': 101}
+2025-09-24 09:39:05,143 - tools.optimized_hand_processor - INFO - Apdorojimas baigtas: 101 rankų per 125.27s

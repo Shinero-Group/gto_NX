@@ -1,0 +1,84 @@
+# Spin and Go Poker Bot Configuration
+# Nukopijuokite šį failą į .env ir užpildykite savo duomenis
+
+# Winamax prisijungimo duomenys
+WINAMAX_USERNAME=your_username
+WINAMAX_PASSWORD=your_password
+
+# Bot konfigūracija
+MAX_TABLES=6
+HEADLESS_MODE=false
+DEBUG_MODE=false
+
+# Statistikų duomenų bazė
+DATABASE_PATH=spin_go_stats.db
+
+# Logging
+LOG_LEVEL=INFO
+LOG_FILE=spin_go_bot.log
+
+# Bot detection avoidance
+HUMAN_BEHAVIOR=true
+RANDOM_DELAYS=true
+ERROR_RATE=0.05
+
+# Strategijos profilis
+STRATEGY_PROFILE=mixed
+TIGHTNESS_LEVEL=0.5
+AGGRESSION_LEVEL=0.5
+
+# Multi-table nustatymai
+TABLE_PRIORITY_HIGH=10
+TABLE_PRIORITY_MEDIUM=5
+TABLE_PRIORITY_LOW=1
+
+# ICM nustatymai
+ICM_FACTOR_EARLY=1.0
+ICM_FACTOR_MIDDLE=1.2
+ICM_FACTOR_LATE=1.5
+ICM_FACTOR_BUBBLE=2.0
+
+# Stack pressure nustatymai
+SHORT_STACK_BB=8
+MEDIUM_STACK_BB=15
+DEEP_STACK_BB=25
+
+# Tournament phase nustatymai
+EARLY_PHASE_LEVELS=3
+MIDDLE_PHASE_LEVELS=8
+LATE_PHASE_LEVELS=15
+
+# Statistikų nustatymai
+STATS_UPDATE_INTERVAL=60
+STATS_EXPORT_INTERVAL=3600
+PERFORMANCE_REPORT_INTERVAL=1800
+
+# Priešininkų profiliavimas
+OPPONENT_TRACKING=true
+OPPONENT_ANALYSIS_DEPTH=100
+OPPONENT_UPDATE_INTERVAL=300
+
+# Mokymosi nustatymai
+LEARNING_ENABLED=true
+LEARNING_RATE=0.1
+LEARNING_UPDATE_INTERVAL=600
+
+# Rizikos valdymas
+MAX_LOSS_PER_SESSION=100.0
+MAX_LOSS_PER_TABLE=50.0
+BANKROLL_LIMIT=1000.0
+
+# Notifikacijos
+NOTIFICATIONS_ENABLED=false
+NOTIFICATION_EMAIL=your_email@example.com
+NOTIFICATION_WEBHOOK_URL=
+
+# Backup nustatymai
+BACKUP_ENABLED=true
+BACKUP_INTERVAL=3600
+BACKUP_RETENTION_DAYS=30
+
+# Performance nustatymai
+MAX_MEMORY_USAGE=1024
+MAX_CPU_USAGE=80
+CLEANUP_INTERVAL=1800

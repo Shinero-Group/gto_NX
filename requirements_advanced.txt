@@ -1,0 +1,42 @@
+# Advanced Spin and Go Bot - Visos priklausomybės
+
+# Core dependencies (built-in, no need to install)
+# asyncio, json, logging, time, typing, dataclasses, enum, pathlib, os, sys, sqlite3, collections, concurrent.futures, threading, queue, math, statistics, random, datetime, re, pickle
+
+# Web automation
+playwright==1.47.0
+selenium==4.15.0
+
+# Windows automation (PokerStars desktop client)
+pywin32==306
+pyautogui==0.9.54
+psutil==5.9.6
+
+# AI and ML
+openai==1.51.0
+anthropic==0.34.0
+google-generativeai==0.8.3
+aiohttp==3.9.0
+
+# Machine Learning
+torch==2.1.0
+torchvision==0.16.0
+torchaudio==2.1.0
+scikit-learn==1.3.2
+numpy==1.24.3
+pandas==2.1.4
+
+# Data processing
+requests==2.32.3
+python-dotenv==1.0.1
+
+# Logging and debugging
+colorlog==6.8.0
+
+# Optional: Local AI
+# ollama==0.1.7  # Uncomment if using local AI
+
+# Development
+pytest==7.4.3
+black==23.11.0
+flake8==6.1.0
